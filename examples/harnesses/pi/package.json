@@ -18,7 +18,7 @@
     "verify": "tsc --noEmit && next build --webpack"
   },
   "dependencies": {
-    "@earendil-works/pi-coding-agent": "^0.79.4",
+    "@earendil-works/pi-coding-agent": "^1.10.0",
     "@openuidev/intelligent-ui-library": "0.0.4",
     "@openuidev/lang-core": "1.2.1",
     "@openuidev/react-headless": "0.20.3",
