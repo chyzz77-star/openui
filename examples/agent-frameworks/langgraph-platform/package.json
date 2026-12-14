@@ -38,7 +38,7 @@
     "zustand": "^4.5.5"
   },
   "devDependencies": {
-    "@langchain/langgraph-cli": "^1.4.3",
+    "@langchain/langgraph-cli": "^1.10.1",
     "@openuidev/cli": "0.6.3",
     "@types/node": "^22.15.32",
     "@types/react": "^19",
